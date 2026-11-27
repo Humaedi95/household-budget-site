@@ -1,0 +1,36 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>SakuKeluarga — Anggaran Rumah Tangga</title>
+<meta name="description" content="SakuKeluarga: perencana anggaran, pelacak pengeluaran, tagihan, tujuan tabungan, dan kalkulator untuk rumah tangga Indonesia. Berjalan offline, tanpa akun.">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<header class="site-head">
+  <div class="brand">
+    <span class="brand-mark" aria-hidden="true">Rp</span>
+    <span>
+      <span class="brand-name">SakuKeluarga</span><br>
+      <span class="brand-tag">Anggaran rumah tangga, rapi tanpa ribet</span>
+    </span>
+  </div>
+  <nav class="main-nav" aria-label="Navigasi utama">
+    <a href="#/" data-route="">Ringkasan</a>
+    <a href="#/anggaran" data-route="anggaran">Anggaran</a>
+    <a href="#/pengeluaran" data-route="pengeluaran">Pengeluaran</a>
+    <a href="#/tagihan" data-route="tagihan">Tagihan</a>
+    <a href="#/kalkulator" data-route="kalkulator">Kalkulator</a>
+    <a href="#/laporan" data-route="laporan">Laporan</a>
+  </nav>
+</header>
+<main id="view" aria-live="polite"></main>
+<footer class="site-foot">
+  <p>SakuKeluarga — data contoh Keluarga Wijaya, Jakarta, November 2026.
+  Semua perubahan tersimpan di peramban Anda sendiri dan tidak dikirim ke mana pun.
+  <button class="link-button" type="button" id="reset-sample">Pulihkan data contoh</button></p>
+</footer>
+<script type="module" src="main.js"></script>
+</body>
+</html>
